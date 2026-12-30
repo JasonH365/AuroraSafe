@@ -1,0 +1,4 @@
+interface:
+  display_name: "AuroraSafe"
+  short_description: "核查健康数据的收集、训练、共享、留存与退出条件"
+  default_prompt: "请用 $aurorasafe 审查这款产品的健康数据条款，逐项给出证据和五分钟设置清单。"
